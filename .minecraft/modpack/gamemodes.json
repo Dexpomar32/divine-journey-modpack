@@ -1,0 +1,8 @@
+{
+  "modes": [
+    "hard",
+    "easy"
+  ],
+  "default": "hard",
+  "common": "common"
+}

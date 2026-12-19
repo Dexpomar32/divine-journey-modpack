@@ -1,0 +1,183 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 245
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 262
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Craft some Offensa. Now you can create Ender IO Powered Spawners.",
+      "globalShare:1": 1,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "AWWayofTime:bloodMagicBaseAlchemyItems"
+      },
+      "isGlobal:1": 0,
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Offensa",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "partySingleReward:1": 0,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 0,
+  "questIDLow:4": 223,
+  "rewards:9": {
+    "0:10": {
+      "ignoreDisabled:1": 0,
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "EnderIO:itemSoulVessel",
+          "tag:10": {
+            "ForgeData:10": {
+              "WITCInitialWidth:5": 0.5,
+              "WITCInitialHeight:5": 0.8999999761581421
+            },
+            "Attributes:9": {
+              "0:10": {
+                "Base:6": 6.0,
+                "Name:8": "generic.maxHealth"
+              },
+              "1:10": {
+                "Base:6": 0.0,
+                "Name:8": "generic.knockbackResistance"
+              },
+              "2:10": {
+                "Base:6": 0.699999988079071,
+                "Name:8": "generic.movementSpeed"
+              },
+              "3:10": {
+                "Base:6": 16.0,
+                "Modifiers:9": {
+                  "0:10": {
+                    "UUIDMost:4": 17197836573527,
+                    "UUIDLeast:4": 1690304283040989381,
+                    "Amount:6": -0.08214977470104284,
+                    "Operation:3": 1,
+                    "Name:8": "Random spawn bonus"
+                  }
+                },
+                "Name:8": "generic.followRange"
+              }
+            },
+            "Invulnerable:1": 0,
+            "PortalCooldown:3": 0,
+            "AbsorptionAmount:5": 0.0,
+            "FallDistance:5": 0.0,
+            "DeathTime:2": 0,
+            "DropChances:9": {
+              "0:5": 0.08500000089406967,
+              "1:5": 0.08500000089406967,
+              "2:5": 0.08500000089406967,
+              "3:5": 0.08500000089406967,
+              "4:5": 0.08500000089406967
+            },
+            "PersistenceRequired:1": 0,
+            "id:8": "Bat",
+            "HealF:5": 6.0,
+            "BatFlags:1": 0,
+            "Motion:9": {
+              "0:6": 0.0,
+              "1:6": -0.012494049545296251,
+              "2:6": 0.0
+            },
+            "Leashed:1": 0,
+            "UUIDLeast:4": 5583630969926558955,
+            "Health:2": 6,
+            "Air:2": 300,
+            "OnGround:1": 0,
+            "Dimension:3": 0,
+            "Rotation:9": {
+              "0:5": -45.0,
+              "1:5": 0.0
+            },
+            "UUIDMost:4": 17197836041784,
+            "Equipment:9": {
+              "0:10": {},
+              "1:10": {},
+              "2:10": {},
+              "3:10": {},
+              "4:10": {}
+            },
+            "CustomName:8": "",
+            "Pos:9": {
+              "0:6": 120.75,
+              "1:6": 72.75659436912359,
+              "2:6": 274.75
+            },
+            "Fire:2": -1,
+            "CanPickUpLoot:1": 0,
+            "HurtTime:2": 0,
+            "AttackTime:2": 0,
+            "CustomNameVisible:1": 0
+          }
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 0,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "AWWayofTime:bloodMagicBaseAlchemyItems"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+/natives/
+/.minecraft/saves/
+/.minecraft/backups/
+/.minecraft/logs/
+/.minecraft/crash-reports/
+/.minecraft/screenshots/
+/.minecraft/journeymap/data/
+/.minecraft/falsepattern/
+/.minecraft/coretweaks/
+/.minecraft/local/
+/.minecraft/localdata/
+/.minecraft/TCNodeTracker/
+/.minecraft/hs_err_pid*.log
+/.minecraft/bettercrashes-stackdeobfuscator-methods.csv
+/.minecraft/usernamecache.json
+/.minecraft/usercache.json
+/.minecraft/servers.dat*

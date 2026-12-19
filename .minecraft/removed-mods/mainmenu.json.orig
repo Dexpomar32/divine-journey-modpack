@@ -1,0 +1,321 @@
+{
+    "images":
+    {
+		"modpack":
+		{
+            "image" : "mainmenu:modpack.png",
+            "posX" : -265,
+            "posY" : -200,
+            "width" : 552,
+            "height" : 256,
+            "alignment" : "center"
+		},
+		"singleplayer-image":
+		{
+            "image" : "mainmenu:singleplayer.png",
+            "hoverImage" : "mainmenu:singleplayer-hover.png",
+            "posX" : -198,
+            "posY" : 0,
+            "width" : 88,
+            "height" : 140,
+            "alignment" : "center"
+		},
+		"multiplayer-image":
+		{
+            "image" : "mainmenu:multiplayer.png",
+            "hoverImage" : "mainmenu:multiplayer-hover.png",
+            "posX" : -103,
+            "posY" : 0,
+            "width" : 88,
+            "height" : 140,
+            "alignment" : "center"
+		},
+		"options-image":
+		{
+            "image" : "mainmenu:options.png",
+            "hoverImage" : "mainmenu:options-hover.png",
+            "posX" : -8,
+            "posY" : 0,
+            "width" : 100,
+            "height" : 67,
+            "alignment" : "center"
+		},
+		"mods-image":
+		{
+            "image" : "mainmenu:mods.png",
+            "hoverImage" : "mainmenu:mods-hover.png",
+            "posX" : -8,
+            "posY" : 74,
+            "width" : 100,
+            "height" : 67,
+            "alignment" : "center"
+		},
+		"language-image":
+		{
+            "image" : "mainmenu:language.png",
+            "hoverImage" : "mainmenu:language-hover.png",
+            "posX" : 99,
+            "posY" : 0,
+            "width" : 47,
+            "height" : 42,
+            "alignment" : "center"
+		},
+		"info-image":
+		{
+            "image" : "mainmenu:info.png",
+            "hoverImage" : "mainmenu:info-hover.png",
+            "posX" : 153,
+            "posY" : 0,
+            "width" : 47,
+            "height" : 42,
+            "alignment" : "center"
+		},
+		"changelog-image":
+		{
+            "image" : "mainmenu:changelogs.png",
+            "hoverImage" : "mainmenu:changelogs-hover.png",
+            "posX" : 99,
+            "posY" : 49,
+            "width" : 100,
+            "height" : 42,
+            "alignment" : "center"
+		},
+		"quit-image":
+		{
+            "image" : "mainmenu:quit.png",
+            "hoverImage" : "mainmenu:quit-hover.png",
+            "posX" : 99,
+            "posY" : 98,
+            "width" : 100,
+            "height" : 42,
+            "alignment" : "center"
+		}
+    },
+
+    "buttons":
+    {
+        "singleplayer":
+        {
+            "text" : "",
+            "posX" : -198,
+            "posY" : 0,
+            "width" : 88,
+            "height" : 140,
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "singleplayer"
+            }
+        },        
+        "multiplayer":
+        {
+            "text" : "",
+            "posX" : -103,
+            "posY" : 0,
+            "width" : 98,
+            "height" : 147,
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "multiplayer"
+            }
+        },        
+        "mods":
+        {
+            "text" : "",
+            "posX" : -8,
+            "posY" : 74,
+            "width" : 100,
+            "height" : 67,
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "mods"
+            }
+        },
+        "changelog":
+        {
+            "text" : "",
+            "posX" : 99,
+            "posY" : 49,
+            "width" : 100,
+            "height" : 42,
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openLink",
+				"link" : "http://www.technicpack.net/modpack/divinejourney.954330/changelog"
+            }
+        },		
+        "options":
+        {
+            "text" : "",
+            "posX" : -8,
+            "posY" : 0,
+            "width" : 100,
+            "height" : 67,
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "options"
+            }
+        },        
+        "quit":
+        {
+            "text" : "",
+            "posX" : 99,
+            "posY" : 98,
+            "width" : 100,
+            "height" : 42,
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "quit"
+            }
+        },	
+        "language":
+        {
+            "text" : "",
+            "posX" : 99,
+            "posY" : 0,
+            "width" : 47,
+            "height" : 42,
+			"tooltip": "Language",
+			"alignment" : "center",
+			"imageWidth": "40",
+			"imageHeight": "40",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "languages"
+            }
+        },        
+        "info":
+        {
+            "text" : "",
+            "posX" : 153,
+            "posY" : 0,
+            "width" : 47,
+            "height" : 42,
+			"tooltip": "Minecraft Forum Post with Information",
+			"alignment" : "center",
+			"texture" : "mainmenu:largebutton.png",
+            "action" : 
+            {
+                "type" : "openLink",
+				"link" : "http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mod-packs/2785708"
+            }
+        },	
+        "refresh":
+        {
+            "text" : "",
+            "posX" : -20,
+            "posY" : 0,
+            "width" : 20,
+            "height" : 20,
+			"alignment" : "top_right",
+            "texture" : "mainmenu:largebutton.png",
+            "action" : 
+		{
+                "type" : "refresh"
+		}
+        }
+    },
+    
+    "texts":
+    {
+        "mojang":
+        {
+            "text" : "Copyright Mojang AB",
+            "posX" : -65,
+            "posY" : -13,
+			"fontSize" : .6,
+            "color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "bottom_right"
+        },
+		"forge":{
+			"text" : "Minecraft #mcversion#",
+            "posX" : 3,
+            "posY" : -19,
+			"fontSize" : .6,
+            "color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "bottom_left"
+		},
+		"modsloaded":{
+			"text" : "#modsloaded# Mods Loaded",
+            "posX" : 3,
+            "posY" : -13,
+			"fontSize" : .6,
+            "color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "bottom_left"
+		},
+		"modpack":{
+			"text" : "Divine Journey version 1.5.7",
+            "posX" : 3,
+            "posY" : -31,
+			"fontSize" : .6,
+            "color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "bottom_left"
+		},
+		"creator":{
+			"text" : "- modpack by Atricos",
+            "posX" : 3,
+            "posY" : -25,
+			"fontSize" : .6,
+            "color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "bottom_left"
+		},
+		"newsLine1":{
+			"text" : "",
+            "posX" : -140,
+            "posY" : 5,
+			"fontSize" : 1.3,
+			"color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "top_right"
+		},
+		"newsLine2":{
+			"text" : "",
+            "posX" : -140,
+            "posY" : 19,
+			"fontSize" : 1.3,
+            "color" : -1,
+			"hoverColor" : -1,
+            "alignment" : "top_right"
+		},
+		"newsLine3":{
+			"text" : "",
+            "posX" : -140,
+            "posY" : 33,
+			"fontSize" : .8,
+            "color" : -1,
+			"hoverColor" : 13158400,
+            "alignment" : "top_right"
+		}
+    },
+    
+    "other":
+    {
+		"background":
+		{
+			"image" : "mainmenu:background.png",
+			"mode" : "fill"
+		}
+    }
+}

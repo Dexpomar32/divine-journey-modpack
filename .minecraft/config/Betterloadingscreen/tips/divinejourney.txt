@@ -1,0 +1,16 @@
+#Divine Journey loading tips
+Open the quest book with the Quest Book item or its key (Controls -> BetterQuesting).
+VeinMiner: hold its key while breaking logs or ore to break the whole vein.
+Attacks need to charge now: wait for the indicator next to the crosshair for full damage.
+Tinkers' and other modded weapons have an attack speed too: heavy ones hit slowly but hard.
+Sprint in water to swim; you fit through one-block gaps while swimming or crawling.
+Witchery rituals need a vanilla bed, and Extra Utilities rituals a vanilla enchanting table.
+Not sure where an item comes from? Look it up in NEI with R (recipe) and U (usage).
+The Thaumonomicon is your best friend in the magic chapters.
+Blood Magic: build your altar early; blood orbs gate most recipes.
+Draconic Evolution needs a lot of Draconium: dig deep, or visit the End.
+DivineRPG dimensions get harder one by one: Eden, Wildwood, Apalachia, Skythern, Mortum.
+JourneyMap: press J for the full map, waypoints with B.
+Hold Shift over an item to see more information in the tooltip.
+Magical Crops essences can be turned into almost any resource.
+Applied Energistics: the Wireless Crafting Terminal works anywhere in range of an access point.
