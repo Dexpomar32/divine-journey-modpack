@@ -2624,7 +2624,7 @@ ThermalFoundation:FluidCoal, Liquifacted Coal
 ExtraUtilities:chestMini, Mini-Chest
 ExtraUtilities:chestFull, Slightly Larger Chest
 ExtraUtilities:enderCollector, Ender Collector
-ExtraUtilities:endConstructor:0, QED (Quite Expensive Decoration)
+ExtraUtilities:endConstructor:0, QED (Quark/Electron Director)
 ExtraUtilities:endConstructor:2, Ender-Flux Crystal
 ExtraUtilities:endMarker, Ender-Marker
 ExtraUtilities:curtains, Blackout Curtains
@@ -7598,6 +7598,7 @@ IronChest:BlockIronChest:5, Crystal Chest
 IronChest:BlockIronChest:6, Obsidian Chest
 IronChest:BlockIronChest:7, DirtChest 9000!
 IronChest:BlockIronChest:8, Netherite Chest
+JABBA:barrel, Better Barrel
 NetherOres:tile.netherores.ore.0:0, Nether Coal Ore
 NetherOres:tile.netherores.ore.0:1, Nether Diamond Ore
 NetherOres:tile.netherores.ore.0:2, Nether Gold Ore
@@ -7868,6 +7869,7 @@ runicdungeons:tile.runicSteelBlock, Runic Steel Block
 runicdungeons:tile.corridorKeyhole, Dungeon Keyhole
 salisarcana:blockCustomPlank:0, Greatwood Planks
 salisarcana:blockCustomPlank:1, Silverwood Planks
+saplingshop:shop, Sapling Shop
 StorageDrawers:fullDrawers1:0, Oak Drawer
 StorageDrawers:fullDrawers1:1, Spruce Drawer
 StorageDrawers:fullDrawers1:2, Birch Drawer
@@ -12443,6 +12445,7 @@ appliedenergistics2:item.ItemFacade:0, Cable Facade - Runic Steel Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Dungeon Keyhole
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Greatwood Planks
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Silverwood Planks
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Sapling Shop
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Oak Trim
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Spruce Trim
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Birch Trim
@@ -17243,6 +17246,42 @@ IronChest:woodCopperUpgrade, Wood to Copper Chest Upgrade
 IronChest:diamondObsidianUpgrade, Diamond to Obsidian Chest Upgrade
 IronChest:obsidianNetheriteUpgrade, Obsidian to Netherite Chest Upgrade
 IronChest:ironSteelUpgrade, Iron to Steel Chest Upgrade
+JABBA:upgradeStructural:0, item.upgrade.structural.1.name
+JABBA:upgradeStructural:1, item.upgrade.structural.2.name
+JABBA:upgradeStructural:2, item.upgrade.structural.3.name
+JABBA:upgradeStructural:3, item.upgrade.structural.4.name
+JABBA:upgradeStructural:4, item.upgrade.structural.5.name
+JABBA:upgradeStructural:5, item.upgrade.structural.6.name
+JABBA:upgradeStructural:6, item.upgrade.structural.7.name
+JABBA:upgradeCore:0, Storage upgrade
+JABBA:upgradeCore:1, BSpace upgrade
+JABBA:upgradeCore:2, Redstone upgrade
+JABBA:upgradeCore:3, Hopper upgrade
+JABBA:upgradeCore:4, Storage upgrade x3
+JABBA:upgradeCore:5, Storage upgrade x9
+JABBA:upgradeCore:6, Storage upgrade x27
+JABBA:upgradeCore:7, Void upgrade
+JABBA:upgradeCore:8, Storage upgrade x81
+JABBA:upgradeCore:9, Storage upgrade x243
+JABBA:upgradeCore:10, Creative upgrade
+JABBA:upgradeCore:11, Storage upgrade x729
+JABBA:upgradeCore:12, Storage upgrade x2187
+JABBA:upgradeCore:13, Storage upgrade x6561
+JABBA:upgradeSide:0, Sticker
+JABBA:upgradeSide:1, Hopper facade
+JABBA:upgradeSide:2, Redstone facade
+JABBA:mover, Dolly
+JABBA:moverFolded, Dolly (Folded)
+JABBA:moverDiamond, Diamond Dolly
+JABBA:hammer:0, Barrel Hammer
+JABBA:hammer:1, Barrel Hammer(Resonating)
+JABBA:hammer:2, Barrel Hammer(Redstone)
+JABBA:hammer:3, Barrel Hammer(Hopping)
+JABBA:hammer:4, Barrel Hammer(Storage)
+JABBA:hammer:5, Barrel Hammer(Structural)
+JABBA:hammer:6, Barrel Hammer(Void)
+JABBA:hammer:7, Barrel Hammer(Creative)
+JABBA:tuningFork, B-Space tuning fork
 naturescompass:NaturesCompass, Nature's Compass
 OpenBlocks:hangglider, Hang Glider
 OpenBlocks:generic:0, Glider Wing
@@ -23231,6 +23270,7 @@ ThermalDynamics:cover:0, Runic Steel Block Cover
 ThermalDynamics:cover:0, Dungeon Keyhole Cover
 ThermalDynamics:cover:0, Greatwood Planks Cover
 ThermalDynamics:cover:0, Silverwood Planks Cover
+ThermalDynamics:cover:0, Sapling Shop Cover
 ThermalDynamics:cover:0, Oak Trim Cover
 ThermalDynamics:cover:0, Spruce Trim Cover
 ThermalDynamics:cover:0, Birch Trim Cover

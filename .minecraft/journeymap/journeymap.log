@@ -1,14 +1,14 @@
-[10:39:06] [Client thread/INFO] [JMLogger] JourneyMap log initialized.
-[10:39:06] [Client thread/INFO] [JourneymapClient] initialize ENTER
-[10:39:06] [Client thread/INFO] [PropertiesBase] Loaded CoreProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.core.config
-[10:39:06] [Client thread/INFO] [PropertiesBase] Loaded FullMapProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.fullmap.config
-[10:39:06] [Client thread/INFO] [PropertiesBase] Loaded MiniMapProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.minimap.config
-[10:39:06] [Client thread/INFO] [PropertiesBase] Loaded MiniMapProperties2 from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.minimap2.config
-[10:39:06] [Client thread/INFO] [PropertiesBase] Loaded WebMapProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.webmap.config
-[10:39:06] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
-[10:39:06] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
-[10:39:06] [Client thread/INFO] [PropertiesBase] Loaded WaypointProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.waypoint.config
-[10:39:06] [Client thread/INFO] [?] Version: JourneyMap 5.2.23 NoRadar, built with Forge 10.13.4.1614
+[20:56:23] [Client thread/INFO] [JMLogger] JourneyMap log initialized.
+[20:56:23] [Client thread/INFO] [JourneymapClient] initialize ENTER
+[20:56:23] [Client thread/INFO] [PropertiesBase] Loaded CoreProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.core.config
+[20:56:23] [Client thread/INFO] [PropertiesBase] Loaded FullMapProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.fullmap.config
+[20:56:23] [Client thread/INFO] [PropertiesBase] Loaded MiniMapProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.minimap.config
+[20:56:23] [Client thread/INFO] [PropertiesBase] Loaded MiniMapProperties2 from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.minimap2.config
+[20:56:23] [Client thread/INFO] [PropertiesBase] Loaded WebMapProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.webmap.config
+[20:56:23] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
+[20:56:23] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
+[20:56:23] [Client thread/INFO] [PropertiesBase] Loaded WaypointProperties from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/config/5.2/journeymap.waypoint.config
+[20:56:23] [Client thread/INFO] [?] Version: JourneyMap 5.2.23 NoRadar, built with Forge 10.13.4.1614
 Forge: 10.13.4.1614
 Environment: os.name, os.arch, java.version, user.country, user.language=null, game language=en_US, locale=en_us
 NoRadar Features: 
@@ -23,44 +23,28 @@ FullMapProperties{entityIconSetName=2D, showAnimals=true, showMobs=true, showPet
 WaypointProperties{autoHideLabel=true, beaconEnabled=false, boldLabel=false, createDeathpoints=true, deleteDeathpointOnArrival=false, fontScale=2, keepOnlyLatestDeathpoint=false, managerEnabled=true, maxDistance=0, arrivalHorizontalRange=3, arrivalVerticalRange=3, name=waypoint, showDistance=true, showName=true, showRotatingBeam=true, showStaticBeam=true, showTexture=true, textureSmall=true, beaconFadeStart=40, beaconFadeEnd=5}
 WebMapProperties: , enabled=false, port=8080, showMobs=true, showAnimals=true, showVillagers=true, showPets=true, showPlayers=true, showWaypoints=true, entityIconSetName=2D, entityScale=100, entityBlur=true
 CoreProperties{announceMod=false, autoMapPoll=2000, browserPoll=2000, cacheAnimalsData=3100, cacheMobsData=3000, cachePlayerData=1000, cachePlayersData=2000, cacheVillagersData=2200, caveIgnoreGlass=true, isUpdateCheckEnabled=true, renderDelay=2, hideSneakingEntities=true, logLevel=INFO, mapAntialiasing=true, mapBathymetry=false, mapCaveLighting=true, mapCrops=true, mapPlants=false, mapPlantShadows=false, mapSurfaceAboveCaves=true, tileHighDisplayQuality=true, mapTransparency=true, maxAnimalsData=32, maxMobsData=32, maxPlayersData=32, maxVillagersData=32, optionsManagerViewed=5.2.23, radarLateralDistance=64, radarVerticalDistance=16, recordCacheStats=false, renderOverlayEventTypeName=ALL, renderOverlayPreEvent=true, renderDistanceCaveMin=3, renderDistanceCaveMax=3, renderDistanceSurfaceMin=4, renderDistanceSurfaceMax=7, revealShape=Circle, themeName=Purist, tileRenderType=1}
-[10:39:06] [Client thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 0 avg NaNms
-[10:39:09] [Client thread/INFO] [JourneymapClient] postInitialize ENTER
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.ChatEventHandler registered in MinecraftForgeBus
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.StateTickHandler registered in FMLCommonHandlerBus
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.WorldEventHandler registered in MinecraftForgeBus
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.ChunkUpdateHandler registered in MinecraftForgeBus
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.WaypointBeaconHandler registered in MinecraftForgeBus
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.TextureAtlasHandler registered in MinecraftForgeBus
-[10:39:09] [Client thread/INFO] [WorldInfoHandler] Registered channel: world_info
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.MiniMapOverlayHandler registered in MinecraftForgeBus
-[10:39:09] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.KeyEventHandler registered in FMLCommonHandlerBus
-[10:39:09] [Client thread/INFO] [IconSetFileHandler] Initializing icon sets...
-[10:39:09] [Client thread/TRACE] [ThemeFileHandler] Initializing themes ...
-[10:39:09] [Client thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed§8 count §r1§8 avg §r30.52§8ms§r
-[10:39:09] [JM-VersionCheck-1/INFO] [VersionCheck$1] Newer version online: JourneyMap 6.0.10.jar for Minecraft 1.7.10 on https://www.curseforge.com/minecraft/mc-mods/journeymap/files/all?page=1&pageSize=20&version=1.7.1010140751
-[10:39:14] [Client thread/INFO] [ColorManager] Loading blocks and textures...
-[10:39:14] [Client thread/INFO] [BlockMD] Built BlockMD cache (7670) : BlockMD.reset count 1 avg 34.98ms
-[10:39:14] [Client thread/INFO] [BlockSpriteMD] Built BlockSpriteMD cache (12493) : BlockSpriteMD.reset count 1 avg 7.21ms
-[10:39:14] [Client thread/INFO] [ColorHelper_1_7_10] Created block atlas copy 4096x4096 in 31.352211ms
-[10:39:15] [Client thread/INFO] [ColorManager] Initialized 7634 block colors (22ms) and 7619 sprite colors (13ms) from mods and resource packs
-[10:39:34] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
-[10:39:34] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
-[10:39:35] [Client thread/INFO] [WaypointStore] Loaded 4 waypoints from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/waypoints
-[10:39:35] [Client thread/INFO] [ColorManager] Blocks and textures are current
-[10:39:35] [Client thread/INFO] [JourneymapClient] Mapping started in /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/DIM0. Memory: 7640MB total, 2124MB free 
-[11:09:39] [Client thread/INFO] [StatTimer] TileDrawStep.updateRegionTexture hit max count, 1000000
-[11:09:39] [Client thread/INFO] [StatTimer] TileDrawStep.draw(low) hit max count, 1000000
-[11:29:07] [Client thread/INFO] [JourneymapClient] Mapping halted in /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/DIM0
-[11:29:08] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
-[11:29:08] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
-[11:29:08] [Client thread/INFO] [WaypointStore] Loaded 4 waypoints from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/waypoints
-[11:29:08] [Client thread/INFO] [ColorManager] Blocks and textures are current
-[11:29:08] [Client thread/INFO] [JourneymapClient] Mapping started in /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/DIM-1. Memory: 6646MB total, 3514MB free 
-[11:29:38] [Client thread/INFO] [JourneymapClient] Mapping halted in /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/DIM-1
-[11:29:38] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
-[11:29:38] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
-[11:29:39] [Client thread/INFO] [WaypointStore] Loaded 4 waypoints from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/waypoints
-[11:29:39] [Client thread/INFO] [ColorManager] Blocks and textures are current
-[11:29:39] [Client thread/INFO] [JourneymapClient] Mapping started in /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/DIM0. Memory: 6646MB total, 4286MB free 
-[11:52:58] [Client thread/INFO] [StatTimer] TileDrawStep.updateRegionTexture hit max count, 1000000
-[11:52:58] [Client thread/INFO] [StatTimer] TileDrawStep.draw(low) hit max count, 1000000
+[20:56:23] [Client thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 0 avg NaNms
+[20:56:25] [Client thread/INFO] [JourneymapClient] postInitialize ENTER
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.ChatEventHandler registered in MinecraftForgeBus
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.StateTickHandler registered in FMLCommonHandlerBus
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.WorldEventHandler registered in MinecraftForgeBus
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.ChunkUpdateHandler registered in MinecraftForgeBus
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.WaypointBeaconHandler registered in MinecraftForgeBus
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.TextureAtlasHandler registered in MinecraftForgeBus
+[20:56:25] [Client thread/INFO] [WorldInfoHandler] Registered channel: world_info
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.MiniMapOverlayHandler registered in MinecraftForgeBus
+[20:56:25] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.KeyEventHandler registered in FMLCommonHandlerBus
+[20:56:25] [Client thread/INFO] [IconSetFileHandler] Initializing icon sets...
+[20:56:25] [Client thread/TRACE] [ThemeFileHandler] Initializing themes ...
+[20:56:25] [Client thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed§8 count §r1§8 avg §r23.99§8ms§r
+[20:56:26] [JM-VersionCheck-1/INFO] [VersionCheck$1] Newer version online: JourneyMap 6.0.10.jar for Minecraft 1.7.10 on https://www.curseforge.com/minecraft/mc-mods/journeymap/files/all?page=1&pageSize=20&version=1.7.1010140751
+[20:56:31] [Client thread/INFO] [ColorManager] Loading blocks and textures...
+[20:56:31] [Client thread/INFO] [BlockMD] Built BlockMD cache (7672) : BlockMD.reset count 1 avg 27.08ms
+[20:56:31] [Client thread/INFO] [BlockSpriteMD] Built BlockSpriteMD cache (12532) : BlockSpriteMD.reset count 1 avg 6.97ms
+[20:56:31] [Client thread/INFO] [ColorHelper_1_7_10] Created block atlas copy 4096x4096 in 37.07303ms
+[20:56:31] [Client thread/INFO] [ColorManager] Initialized 7636 block colors (21ms) and 7656 sprite colors (13ms) from mods and resource packs
+[20:56:37] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
+[20:56:37] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
+[20:56:37] [Client thread/INFO] [WaypointStore] Loaded 4 waypoints from /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/waypoints
+[20:56:37] [Client thread/INFO] [ColorManager] Blocks and textures are current
+[20:56:37] [Client thread/INFO] [JourneymapClient] Mapping started in /home/dexpomar/.local/share/PrismLauncher/instances/Divine Journey/.minecraft/journeymap/data/sp/Divine Journey/DIM0. Memory: 7352MB total, 3942MB free 

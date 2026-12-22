@@ -15,7 +15,7 @@ difficulty:2
 fancyGraphics:true
 ao:2
 clouds:true
-resourcePacks:["MCNT-Mod-Addon-2.2.0.zip","Thermal-Foundation-Textures-Backport.zip","Modernity-29x-6305996.zip","DJ-Ground-PPF.zip","DivineRPG-Reborn-1.7.10-port.zip","Modernity-GTNH-Dark-UI.zip","Shadow.UI.v5.46.zip","DJ-NEI-Dark.zip","DJ-Dark-Extras.zip","DJ-Music-Mix.zip"]
+resourcePacks:["MCNT-Mod-Addon-2.2.0.zip","Thermal-Foundation-Textures-Backport.zip","Modernity-29x-6305996.zip","DJ-Ground-PPF.zip","DivineRPG-Reborn-1.7.10-port.zip","Modernity-GTNH-Dark-UI.zip","Shadow.UI.v5.46.zip","DJ-NEI-Dark.zip","DJ-Dark-Extras.zip","DJ-Music-Mix.zip","DJ-Tooltips.zip"]
 lastServer:
 lang:en_US
 chatVisibility:0
